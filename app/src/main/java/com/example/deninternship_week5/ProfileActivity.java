@@ -158,6 +158,7 @@ public class ProfileActivity extends AppCompatActivity {
                 tvQuizHistory.setText(quizCount + " Completed");
 
 
+
                 // Task Count (Pending)
                 DataSnapshot tasksSnap = snapshot.child("tasks");
                 long pendingCount = 0;
@@ -171,7 +172,6 @@ public class ProfileActivity extends AppCompatActivity {
                 }
                 tvTaskCount.setText(pendingCount + " Pending");
             }
-
             @Override
             public void onCancelled(DatabaseError error) {
                 Toast.makeText(ProfileActivity.this, "Error: " + error.getMessage(), Toast.LENGTH_SHORT).show();
